@@ -1,12 +1,12 @@
 # Держи лифт
 
-[**Скачать 0.1 для Windows x64 (ZIP, 150 МБ)**](https://github.com/kantemiir/HoldTheLift-Playtest/releases/download/0.1/HoldTheLift-0.1-win64.zip) · [Все версии](https://github.com/kantemiir/HoldTheLift-Playtest/releases)
+[**Скачать 0.2 для Windows x64 (ZIP, 191 МБ)**](https://github.com/kantemiir/HoldTheLift-Playtest/releases/download/0.2/HoldTheLift-0.2-win64.zip) · [Что изменилось](https://github.com/kantemiir/HoldTheLift-Playtest/releases/tag/0.2) · [Все версии](https://github.com/kantemiir/HoldTheLift-Playtest/releases)
 
 Осень 2015 года. У младшего брата в каждой руке по сетке мандаринов. Он просит придержать дверь лифта. Ему на девятый.
 
 ![Брат в кабине лифта с двумя сетками мандаринов](images/lift.jpg)
 
-В версии **0.1** можно пройти первые три этажа и вернуться по лестнице вниз. Прогресс между запусками не сохраняется.
+В версии **0.2** обновили свет и материалы подъезда. У каждой из двенадцати квартир появились свои приметы. Можно пройти первые три этажа и вернуться по лестнице вниз. Прогресс между запусками не сохраняется.
 
 ## Как запустить
 
