@@ -1,6 +1,6 @@
 # Держи лифт
 
-[**Скачать пролог 0.3 для Windows x64 (ZIP, 390 МБ)**](https://github.com/kantemiir/HoldTheLift-Playtest/releases/download/0.3/HoldTheLift-0.3-win64.zip) · [Что изменилось](https://github.com/kantemiir/HoldTheLift-Playtest/releases/tag/0.3) · [Все версии](https://github.com/kantemiir/HoldTheLift-Playtest/releases)
+[**Скачать пролог 0.3.1 для Windows x64 (ZIP, 384 МБ)**](https://github.com/kantemiir/HoldTheLift-Playtest/releases/download/0.3.1/HoldTheLift-0.3.1-win64.zip) · [Что изменилось](https://github.com/kantemiir/HoldTheLift-Playtest/releases/tag/0.3.1) · [Все версии](https://github.com/kantemiir/HoldTheLift-Playtest/releases)
 
 Ночью тебя будит хлопок входной двери. Ты берёшь куртку, выходишь на площадку и спускаешься за женой. На первом этаже звонит телефон.
 
