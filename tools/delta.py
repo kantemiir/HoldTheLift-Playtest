@@ -53,13 +53,13 @@ def make():
                 known={sha(src[a:a+n]):a for a,n in ranges(src)}
                 cursor=0
                 for at,n in sorted(ranges(dst)):
-                    base=known.get(sha(dst[at:at+n]))
-                    if base is None: continue
+                    offset=known.get(sha(dst[at:at+n]))
+                    if offset is None: continue
                     assert at>=cursor
                     if at>cursor:
                         rec['parts'].append(['new',len(additions),at-cursor])
                         additions.extend(dst[cursor:at])
-                    rec['parts'].append(['old',base,n])
+                    rec['parts'].append(['old',offset,n])
                     cursor=at+n
                 rec['parts'].append(['new',len(additions),len(after)-cursor])
                 additions.extend(dst[cursor:])
