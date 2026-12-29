@@ -1,0 +1,52 @@
+name: Assemble Windows draft
+on:
+  workflow_dispatch:
+    inputs:
+      base:
+        required: true
+        type: string
+      version:
+        required: true
+        type: string
+      draft:
+        required: true
+        type: string
+      checksum:
+        required: true
+        type: string
+run-name: Assemble ${{ inputs.draft }} ${{ inputs.checksum }}
+permissions:
+  contents: write
+concurrency: windows-draft
+jobs:
+  assemble:
+    if: github.ref == 'refs/heads/main' && github.repository == 'kantemiir/HoldTheLift-Playtest'
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Restore checked files and attach to draft
+        env:
+          GH_TOKEN: ${{ github.token }}
+          BASE: ${{ inputs.base }}
+          VERSION: ${{ inputs.version }}
+          DRAFT: ${{ inputs.draft }}
+          CHECK: ${{ inputs.checksum }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          [[ "$BASE" =~ ^[0-9]+(\.[0-9]+)+$ && "$VERSION" =~ ^[0-9]+(\.[0-9]+)+$ ]]
+          [[ "$CHECK" =~ ^[a-f0-9]{64}$ ]]
+          [[ "$DRAFT" == "$VERSION" || "$DRAFT" == "test-$VERSION-${CHECK:0:10}" ]]
+          [[ $(gh release view "$DRAFT" --json isDraft --jq .isDraft) == true ]]
+          gh release download "$DRAFT" -p changes.zip
+          echo "$CHECK  changes.zip" | sha256sum -c -
+          gh release download "$BASE" -p "HoldTheLift-$BASE-win64.zip" -p "HoldTheLift-$BASE-win64.zip.sha256"
+          tr -d '\r' < "HoldTheLift-$BASE-win64.zip.sha256" | sha256sum -c -
+          python3 tools/delta.py restore "$BASE" "$VERSION"
+          file="HoldTheLift-$VERSION-win64.zip"
+          [[ $(gh release view "$DRAFT" --json isDraft --jq .isDraft) == true ]]
+          gh release upload "$DRAFT" "$file" "$file.sha256"
+          sha256sum "$file" >> "$GITHUB_STEP_SUMMARY"
