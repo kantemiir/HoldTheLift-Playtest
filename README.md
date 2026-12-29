@@ -1,8 +1,10 @@
 # Держи лифт
 
-[**Скачать пролог 0.3.1 для Windows x64 (ZIP, 384 МБ)**](https://github.com/kantemiir/HoldTheLift-Playtest/releases/download/0.3.1/HoldTheLift-0.3.1-win64.zip) · [Что изменилось](https://github.com/kantemiir/HoldTheLift-Playtest/releases/tag/0.3.1) · [Все версии](https://github.com/kantemiir/HoldTheLift-Playtest/releases)
+[**Скачать 0.4 для Windows x64 (ZIP, 388 МБ)**](https://github.com/kantemiir/HoldTheLift-Playtest/releases/download/0.4/HoldTheLift-0.4-win64.zip) · [Что изменилось](https://github.com/kantemiir/HoldTheLift-Playtest/releases/tag/0.4) · [Все версии](https://github.com/kantemiir/HoldTheLift-Playtest/releases)
 
 Ночью тебя будит хлопок входной двери. Ты берёшь куртку, выходишь на площадку и спускаешься за женой. На первом этаже звонит телефон.
+
+В версии **0.4** можно задержаться дома. Включи старый телевизор, найди кассету «Дача, 98 г.» или поставь чайник на плиту. Чтобы выйти в подъезд, по-прежнему достаточно взять куртку.
 
 **Пролог заканчивается, когда обрывается звонок.** После этого можно свободно исследовать все десять этажей. Дальше нет заданий, головоломок или скрытого финала.
 
