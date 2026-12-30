@@ -1,6 +1,6 @@
 # Держи лифт · Два коротких
 
-[**Скачать 0.11.3 для Windows x64 (ZIP, 443 МБ)**](https://github.com/kantemiir/HoldTheLift-Playtest/releases/download/0.11.3/HoldTheLift-0.11.3-win64.zip) · [Что изменилось](https://github.com/kantemiir/HoldTheLift-Playtest/releases/tag/0.11.3) · [Все версии](https://github.com/kantemiir/HoldTheLift-Playtest/releases)
+[**Скачать 0.5 для Windows x64 (ZIP, 443 МБ)**](https://github.com/kantemiir/HoldTheLift-Playtest/releases/download/0.5/HoldTheLift-0.5-win64.zip) · [Что изменилось](https://github.com/kantemiir/HoldTheLift-Playtest/releases/tag/0.5) · [Все версии](https://github.com/kantemiir/HoldTheLift-Playtest/releases)
 
 Витя опять проспал те шесть минут, когда можно было вынести мусор и ни с кем не встретиться. На кухне уже закипел чайник.
 
